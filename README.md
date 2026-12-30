@@ -2,14 +2,12 @@
 
 An open-source, multi-agency web platform concept for public transit operations, workforce management and performance analytics.
 
-## Current release: 0.1.0 — Foundation dashboard
+## Current release: 0.2.0 (demonstration)
 
-This first release provides a responsive dashboard prototype with:
-- Service delivery indicators and planned-versus-delivered chart
-- Operator coverage and fleet availability indicators
-- Operational alert list with filtering and dismissal
-- CSV export of the sample alert list
-- Responsive navigation and placeholder module views
+- Overview dashboard with indicators, chart and alert list
+- Workforce, fleet, service delivery, schedules and performance views
+- Search, status filtering and CSV export
+- Responsive navigation
 
 **Important:** The current dashboard uses illustrative demo data. It is not connected to a transit agency, AVL/ITS platform, payroll, scheduling system or live fleet feed.
 
