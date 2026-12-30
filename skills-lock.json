@@ -1,0 +1,21 @@
+{
+  "skills": {
+    "convert-documents-to-markdown": {
+      "commit": "6feb6c2aedd69b97fa8af112ffeb187dcf79986e",
+      "computedHash": "8551a13cf56aa82e2d584a93c229ce6dbf4c3fd4e7373b20651f44e6d551e784",
+      "installMode": "copy",
+      "skillPath": "skills/convert-documents-to-markdown/SKILL.md",
+      "source": "firecrawl/anydoc",
+      "sourceType": "github"
+    },
+    "find-skills": {
+      "commit": "d39719a60cc463f507bec94c362b15b2bdd08a4e",
+      "computedHash": "dbae978a235df400b15918518c12b274a8d31665b0f4114ecfd1154d0e5d6ae1",
+      "installMode": "copy",
+      "skillPath": "skills/find-skills/SKILL.md",
+      "source": "vercel-labs/skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
