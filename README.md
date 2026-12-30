@@ -29,6 +29,12 @@ npm run build
 npm run preview
 ```
 
+To run the tests (Node.js 22.22.2+ or 24.15+):
+
+```bash
+npm test
+```
+
 ## Planned modules
 
 1. Workforce and operator scheduling
