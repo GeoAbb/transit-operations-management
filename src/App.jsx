@@ -1,6 +1,7 @@
 import React, { useMemo, useState } from 'react';
 import { Activity, BusFront, CalendarDays, ChartNoAxesCombined, ChevronDown, CircleAlert, Clock3, Download, Gauge, LayoutDashboard, MapPinned, Menu, Search, Settings, ShieldCheck, Users, Wrench, X } from 'lucide-react';
 import { Bar, BarChart, CartesianGrid, ResponsiveContainer, Tooltip, XAxis, YAxis } from 'recharts';
+import { Analytics } from '@vercel/analytics/react';
 import ModuleView from './ModuleView.jsx';
 import { downloadCsv } from './csv.js';
 import { modules } from './data.js';
@@ -17,6 +18,7 @@ function App(){
  const visibleAlerts=useMemo(()=>alerts.filter(a=>(a.title+' '+a.detail).toLowerCase().includes(query.toLowerCase())),[alerts,query]);
  const exportReport=()=>downloadCsv('tom-demo-alerts.csv',[['DEMONSTRATION DATA'],['Alert','Priority','Details','Reported'],...visibleAlerts.map(a=>[a.title,a.level,a.detail,a.time])]);
  return <div className="shell">
+  <Analytics />
   <aside className={`sidebar ${mobile?'open':''}`}>
    <div className="brand"><div className="brand-mark"><Activity size={22}/></div><div><b>TOM</b><small>TRANSIT OPERATIONS</small></div><button className="mobile-close" onClick={()=>setMobile(false)}><X/></button></div>
    <div className="agency-label">WORKSPACE</div><button className="agency" onClick={()=>setAgency(agency==='Demo Transit Agency'?'Northstar Transit':'Demo Transit Agency')}><span className="agency-dot"/><span>{agency}</span><ChevronDown size={15}/></button>
